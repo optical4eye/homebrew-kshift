@@ -3,14 +3,14 @@ class Kshift < Formula
   homepage "https://github.com/optical4eye/kshift"
 
   if Homebrew::SimulateSystem.current_arch == :arm
-    url "https://github.com/optical4eye/kshift/releases/download/v0.3.2/kshift-v0.3.2-macos-aarch64.tar.gz"
-    sha256 "521ad2dabf21bf2ce9dce6b1fdf6da6aa0f9a3c1de824364c8c6123acac3c629"
+    url "https://github.com/optical4eye/kshift/releases/download/v0.3.3/kshift-v0.3.3-macos-aarch64.tar.gz"
+    sha256 "7a295829ba0196fc6348a4a08f0e91960ebf604b3861c686b22c4bb603fe066a"
   else
-    url "https://github.com/optical4eye/kshift/releases/download/v0.3.2/kshift-v0.3.2-macos-x86_64.tar.gz"
-    sha256 "fb80cbcccd5ba16b0c0d910fa310f3d90d819376b0092c1af267ea1d94863200"
+    url "https://github.com/optical4eye/kshift/releases/download/v0.3.3/kshift-v0.3.3-macos-x86_64.tar.gz"
+    sha256 "3ad053d2948e168be602971adc8494cd0f62257042846023c8eed25c92b51c26"
   end
 
-  version "0.3.2"
+  version "0.3.3"
   license "MIT"
 
   depends_on :macos
